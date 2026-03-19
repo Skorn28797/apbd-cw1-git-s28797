@@ -20,3 +20,12 @@ static int CalculateMax(int[] numbers)
             max = n;
     return max;
 }
+
+static int CalculateMin(int[] numbers)
+{
+    int min = numbers[0];
+    foreach (var n in numbers)
+        if (n < min)
+            min = n;
+    return min;
+}
